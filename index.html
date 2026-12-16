@@ -1,0 +1,314 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Farid Mohiuddin - AWS Cloud and DevOps Engineer Portfolio">
+<title>Farid Mohiuddin | Cloud & DevOps Engineer</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #0b1120;
+  color: #e5e7eb;
+  line-height: 1.7;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  background: #111827;
+  border-bottom: 1px solid #263247;
+  padding: 18px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+  color: #38bdf8;
+}
+
+nav a {
+  color: #cbd5e1;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #38bdf8;
+}
+
+section {
+  padding: 85px 10%;
+}
+
+.hero {
+  min-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: radial-gradient(circle at top right, #172d48, #0b1120 60%);
+}
+
+.tag {
+  color: #38bdf8;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+h1 {
+  font-size: clamp(38px, 7vw, 65px);
+  margin: 15px 0;
+  line-height: 1.2;
+}
+
+h1 span, h2 {
+  color: #38bdf8;
+}
+
+.hero p {
+  max-width: 650px;
+  color: #aab8ca;
+  font-size: 18px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 23px;
+  background: #0284c7;
+  color: white;
+  text-decoration: none;
+  border-radius: 7px;
+  width: fit-content;
+}
+
+.btn:hover {
+  background: #0369a1;
+}
+
+h2 {
+  font-size: 32px;
+  margin-bottom: 25px;
+}
+
+.about p {
+  color: #b8c4d6;
+  max-width: 850px;
+}
+
+.skills, .projects, .certificates {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 18px;
+}
+
+.card {
+  background: #151f30;
+  padding: 23px;
+  border: 1px solid #26364d;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #38bdf8;
+}
+
+.card h3 {
+  color: #f1f5f9;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #aab8ca;
+  font-size: 14px;
+}
+
+.tech {
+  color: #38bdf8;
+  font-size: 13px;
+  margin-top: 12px;
+}
+
+.contact p {
+  color: #b8c4d6;
+  margin-bottom: 10px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #111827;
+  color: #94a3b8;
+}
+
+@media(max-width: 650px) {
+  header {
+    padding: 15px 5%;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  nav a {
+    margin: 0;
+    font-size: 12px;
+  }
+
+  section {
+    padding: 65px 7%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">FM.</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="tag">AWS CLOUD & DEVOPS ENGINEER</div>
+  <h1>Hi, I'm <span>Farid Mohiuddin</span></h1>
+  <p>
+    I work with cloud technologies, DevOps tools and automation.
+    Passionate about building, deploying and managing modern
+    cloud infrastructure.
+  </p>
+  <a class="btn" href="#projects">Explore My Projects</a>
+</section>
+
+<section class="about" id="about">
+  <h2>About Me</h2>
+  <p>
+    I am a Computer Science Engineering graduate with practical
+    learning experience in AWS Cloud and DevOps technologies.
+    I have worked on hands-on projects involving Jenkins,
+    Docker, Terraform, Kubernetes, Linux and AWS services.
+    I am continuously developing my technical skills through
+    practical labs, projects and knowledge-sharing sessions.
+  </p>
+</section>
+
+<section id="skills">
+  <h2>Technical Skills</h2>
+  <div class="skills">
+    <div class="card"><h3>AWS</h3><p>EC2, S3, IAM, VPC, RDS, ALB, CloudWatch</p></div>
+    <div class="card"><h3>DevOps</h3><p>Jenkins, CI/CD, Git, GitHub, ArgoCD</p></div>
+    <div class="card"><h3>Containers</h3><p>Docker, Kubernetes, EKS</p></div>
+    <div class="card"><h3>Infrastructure</h3><p>Terraform, Ansible</p></div>
+    <div class="card"><h3>Operating Systems</h3><p>Linux, Ubuntu, Amazon Linux</p></div>
+    <div class="card"><h3>Monitoring</h3><p>Prometheus, Grafana, CloudWatch</p></div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Featured Projects</h2>
+  <div class="projects">
+
+    <div class="card">
+      <h3>React Node MySQL CI/CD</h3>
+      <p>
+        Built and ran a React and Node.js application with MySQL.
+        Created Docker images and containers and configured
+        a Jenkins pipeline.
+      </p>
+      <div class="tech">Jenkins | Docker | React | Node.js | MySQL</div>
+      <a class="btn" href="https://github.com/FARIDMOHIUDDIN49/aws-cicd-react-node-mysql-app" target="_blank">GitHub</a>
+    </div>
+
+    <div class="card">
+      <h3>AWS EC2 Auto Scaling</h3>
+      <p>
+        Configured an Auto Scaling Group with launch templates
+        and target tracking based on CPU utilization.
+        Tested scale-out using CPU load.
+      </p>
+      <div class="tech">AWS | EC2 | Auto Scaling | CloudWatch</div>
+    </div>
+
+    <div class="card">
+      <h3>AWS Load Balancing</h3>
+      <p>
+        Practiced Application Load Balancer configuration,
+        target groups, health checks and EC2 integration.
+      </p>
+      <div class="tech">AWS | ALB | EC2 | Target Groups</div>
+    </div>
+
+    <div class="card">
+      <h3>Terraform AWS Infrastructure</h3>
+      <p>
+        Worked on infrastructure automation and AWS
+        infrastructure deployment using Terraform,
+        including EKS-related learning.
+      </p>
+      <div class="tech">Terraform | AWS | EKS</div>
+    </div>
+
+  </div>
+</section>
+
+<section id="certifications">
+  <h2>Learning & Development</h2>
+  <div class="certificates">
+    <div class="card">
+      <h3>AWS Cloud</h3>
+      <p>Hands-on learning with AWS services and infrastructure.</p>
+    </div>
+    <div class="card">
+      <h3>DevOps Engineering</h3>
+      <p>Practical learning in CI/CD, containers and automation.</p>
+    </div>
+    <div class="card">
+      <h3>SmartBridge Internship</h3>
+      <p>AWS Cloud internship and technical project development.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Let's Connect</h2>
+  <p>Interested in cloud computing, DevOps and technology.</p>
+  <p>GitHub: FARIDMOHIUDDIN49</p>
+  <p>LinkedIn: linkedin.com/in/farid-mohiuddin</p>
+
+  <a class="btn" href="https://github.com/FARIDMOHIUDDIN49" target="_blank">Visit My GitHub</a>
+  <a class="btn" href="https://www.linkedin.com/in/farid-mohiuddin/" target="_blank">LinkedIn Profile</a>
+</section>
+
+<footer>
+  © 2026 Farid Mohiuddin | AWS Cloud & DevOps Portfolio
+</footer>
+
+</body>
+</html>
